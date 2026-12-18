@@ -1,0 +1,32 @@
+# Unreal generated files and local caches
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+ImportAssets/
+
+# Local editor and machine settings
+Config/*User*.ini
+Config/DefaultEditorPerProjectUserSettings.ini
+Config/DefaultCrypto.ini
+.vs/
+.idea/
+.DS_Store
+*.sln
+*.suo
+*.xcworkspace/
+*.xcodeproj/
+
+# Local credentials and environment files
+.mcp.json
+.env*
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+
+# Python cache and logs
+__pycache__/
+*.py[cod]
+*.log
